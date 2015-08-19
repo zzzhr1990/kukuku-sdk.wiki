@@ -7,7 +7,9 @@
 系统统一使用 `UTF-8` 格式作为交换编码。
 ####User-Agent####
 `User-Agent` 用于标识应用程序以及其版本号。我们依赖于其进行统计分析、以及防止API被滥用。使用不正确的User-Agent将可能导致被误判为滥用行为。
+
 *正确的 User-Agent 示例 :* 
+
 `Kukuku WindowsPhone Client/1.0.0 (windows-phone@kukuku.cc)`
 
 即
